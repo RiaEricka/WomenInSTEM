@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const team = await getCollection('biography');
+  return team.map((member) => ({
+    params: { id: member.id },
+    props: { member },
+  }));
+}
+
+const { member } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{member.data.name}</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/about">← Back to Team</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>{member.data.name}</h1>
+        <p><strong>Grade:</strong> {member.data.grade}</p>
+        <p><strong>Email:</strong> {member.data.email}</p>
+        
+        {member.data.image && (
+            <img src={member.data.image} alt={member.data.name} style="max-width: 400px;">
+        )}
+        
+        {member.data.linkedin && (
+            <a href={member.data.linkedin} target="_blank">LinkedIn Profile</a>
+        )}
+        
+        {member.body && (
+            <div class="bio">
+                {member.body}
+            </div>
+        )}
+    </main>
+</body>
+</html>
