@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1, h2 {
+    margin: 1rem auto;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header {
+    padding: 0.5rem;
+    background-color: #003DA5;
+    width: 100%;
+    height: 70px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 2em;   
+}
+
+nav img {
+    margin-right: auto;
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+nav li a {
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: large;
+    font-style:normal; 
+    font-family:'Brandon Grotesque', 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+
+}
+
+
+.flex-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-image: url(https://bairesdev.mo.cloudinary.net/blog/2023/06/Women-in-tech.jpg?tx=w_1512,q_auto);
+    background-size: 100vh;
+}
+
+.drip {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /*centers text horizontally*/
+    height: 500px;
+    width: 40%;
+    background-color: rgba(237, 139, 0, 0.8);
+    border-radius: 0px 250px 300px 0px;
+
+}
+
+.drip h1 {
+    color: white;
+    margin: 1rem;
+    text-align: center;
+}
+
+
+.day-container {
+    display: flex;
+    align-items: center;
+    background-color: #003DA5;
+    padding: 4rem;
+    color: white;
+    font-family:'Brandon Grotesque', 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.day-container h1 {
+    margin: 1rem auto;
+}
+
+.day-container p {
+    font-size: 1.2rem;
+}
+
+.day-container iframe {
+    float: right;
+    margin-right: 4rem;
+    margin-left: 4rem;
+} 
+
+.theme-container {
+    display: flex;
+    align-items: center;
+   /* background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),url(https://bairesdev.mo.cloudinary.net/blog/2023/06/Women-in-tech.jpg?tx=w_1512,q_auto); */
+    background-color: darkcyan;
+    background-size: 115vh;
+    padding: 4rem;
+    color: white;
+    font-family:'Brandon Grotesque', 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 2px black;
+    
+    
+}
+
+.theme-container h1 {
+    margin: 1rem auto;
+}
+
+.theme-container h2 {
+    margin: 1rem auto;
+}
+
+.theme-container p {
+    font-size: 1.2rem;
+    margin-top: 50px;
+}
+
+.theme-container img {
+    float: left;
+    margin-right: 2rem;
+}
+
+#events-container {
+    display: flex;
+    align-items: center;
+    background-color: darkslateblue;
+    padding: 4rem;
+    color: white;
+    font-family:'Brandon Grotesque', 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 2px black;
+    
+}
+
+#events-container h1 {
+    margin: 1rem auto;
+}
+
+#events-container h1 {
+    margin: 1rem auto;
+}
+
+#events-container h2 {
+    margin: 1rem auto;
+}
+
+#events-container h2 p {
+    font-size: 1.2rem;
+    margin-top: 50px;
+}
+
+.events {
+    display: inline-block;
+    margin: 1rem;
+}
+
+footer {
+    width: 100%;
+    height: 50px;
+    background-color: #003DA5;
+}
+
